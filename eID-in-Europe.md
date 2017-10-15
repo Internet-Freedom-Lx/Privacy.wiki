@@ -1,5 +1,3 @@
-# eID in Europe
-
 ## Recent News
 |  Date | News Article |
 |--------|----|
