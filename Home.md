@@ -4,4 +4,4 @@ The main idea behind this wiki is for it to be a **Hub** - that is to link to re
 
 About
 -----
-This is the page where we document relevant news on privacy and conduct investigations on certain topics.
+This is the wiki where we document relevant news on privacy and conduct investigations on certain topics.
